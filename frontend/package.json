@@ -27,7 +27,7 @@
     "vue": "3.5.47",
     "vue-router": "5.6.1",
     "vuex": "4.1.0",
-    "webpack-dev-server": "5.2.7",
+    "webpack-dev-server": "6.2.1",
     "@snyk/protect": "1.1309.1"
   },
   "devDependencies": {
