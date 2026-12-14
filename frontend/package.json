@@ -25,7 +25,7 @@
     "minimalist": "1.0.0",
     "serve": "14.2.8",
     "vue": "3.5.47",
-    "vue-router": "5.6.1",
+    "vue-router": "5.7.1",
     "vuex": "4.1.0",
     "webpack-dev-server": "5.2.7",
     "@snyk/protect": "1.1309.1"
@@ -39,7 +39,7 @@
     "@vue/eslint-config-prettier": "10.2.0",
     "@vue/test-utils": "2.6.0",
     "babel-core": "6.26.3",
-    "@babel/eslint-parser": "8.1.5",
+    "@babel/eslint-parser": "8.1.7",
     "babel-jest": "30.5.2",
     "eslint": "10.16.0",
     "eslint-plugin-prettier": "5.5.7",
